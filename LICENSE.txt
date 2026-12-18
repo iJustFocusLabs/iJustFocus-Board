@@ -1,0 +1,12 @@
+iJustFocus Board — Proprietary License  
+Copyright © 2026 Henata Technologies Ltd. All rights reserved.
+
+iJustFocus Board is proprietary software.
+
+Permission is granted to download and use the iJustFocus Board application for personal and commercial use.
+
+You may not modify, decompile, reverse engineer, redistribute, or sublicense the software or any part of it.
+
+No part of the source code is provided or licensed.
+
+For inquiries, contact: support@henata.com
