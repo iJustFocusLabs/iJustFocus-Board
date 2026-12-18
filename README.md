@@ -104,9 +104,14 @@ Each board maintains its own project data and imported assets, allowing projects
 
 ## Installation
 
-Download the latest Windows release from the Releases page.
+iJustFocus Board is a portable Windows application.
+No installation is required.
 
-**Board Releases**
+1. Download the Windows ZIP file.
+2. Extract the archive to your preferred location.
+3. Run `iJustFocus-Board.exe`.
+
+No account, installer, or internet connection is required.
 
 ---
 
